@@ -5,7 +5,6 @@ const stats = [
   { icon: "👥", value: 5000, suffix: "+", label: "Happy Clients" },
   { icon: "🏢", value: 2000, suffix: "+", label: "Companies Served" },
   { icon: "📅", value: 10, suffix: "+", label: "Years of Experience" },
-  { icon: "🎧", value: "24/7", suffix: "", label: "Expert Support" },
 ];
 
 function Counter({ value, suffix, active }) {
@@ -50,7 +49,7 @@ export default function StatsBanner() {
                 <div className="text-4xl font-black text-white leading-tight">
                   <Counter value={s.value} suffix={s.suffix} active={active} />
                 </div>
-                
+
                 <div className="text-blue-200 text-sm font-semibold mt-0.5">{s.label}</div>
               </div>
             </div>

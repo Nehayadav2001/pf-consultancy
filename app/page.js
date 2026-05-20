@@ -8,7 +8,7 @@ import { CTABar, Footer } from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 
 export const metadata = {
-  title: "PF Consultant - Expert EPFO & PF Consultancy Services",
+  title: "Anjana PF ESI Consultant - Expert EPFO & PF Consultancy Services",
   description:
     "Trusted EPFO & PF consultancy. PF registration, UAN activation, PF withdrawal, pension services, KYC update & compliance. 5000+ happy clients.",
 };
@@ -17,12 +17,29 @@ export default function Home() {
   return (
     <main className="min-h-screen">
       <Navbar />
-      <Hero />
-      <Services />
+
+      <div id="home">
+        <Hero />
+      </div>
+
+      <div id="services">
+        <Services />
+      </div>
+
       <StatsBanner />
-      <About />
-      <Testimonials />
-      <CTABar />
+
+      <div id="why-us">
+        <About />
+      </div>
+
+      <div id="testimonials">
+        <Testimonials />
+      </div>
+
+      <div id="contact">
+        <CTABar />
+      </div>
+
       <Footer />
       <WhatsAppButton />
     </main>
